@@ -1,0 +1,28 @@
+/* Style for the theme swatches */
+.theme-swatch {
+    border: 1px solid black;
+    border-radius: 3px;
+    cursor: pointer;
+    height: 50px;
+    width: 50px;
+}
+
+.theme-swatch.selected {
+    border: 3px solid red;
+}
+
+.theme-swatch > span {
+    position: relative;
+    left: 55px;
+    top: 12px;
+}
+
+.theme-swatch.selected > span {
+    font-weight: bold;
+}
+/*
+.theme-swatch-input:focus {
+    outline: 2px solid #0d6efd;
+    outline-offset: 4px;
+}
+*/

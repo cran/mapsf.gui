@@ -1,0 +1,4 @@
+Name: Open mapsf GUI
+Description: Create thematic maps interactively in a Shiny application.
+Binding: run_app
+Interactive: true

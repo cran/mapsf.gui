@@ -1,0 +1,12 @@
+.portrayal-swatch {
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+.portrayal-swatch img {
+    border-radius: 4px;
+}
+
+.portrayal-swatch.selected {
+    border: 3px solid red;
+}

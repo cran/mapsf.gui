@@ -1,0 +1,274 @@
+{
+  "languages": ["en", "es", "fr"],
+  "translation": [
+    { "en": "i18n initialized", "fr": "i18n initialisé", "es": "i18n inicializado" },
+    { "en": "Map layout", "fr": "Mise en page", "es": "Diseño del mapa" },
+    { "en": "Title and credits", "fr": "Titre et crédits", "es": "Título y créditos" },
+    { "en": "Dimensions", "fr": "Dimensions", "es": "Dimensiones" },
+    { "en": "Theme", "fr": "Thème", "es": "Tema" },
+    { "en": "Map elements", "fr": "Éléments d'habillage", "es": "Elementos del mapa" },
+    { "en": "Export settings", "fr": "Paramètres d'export", "es": "Parámetros de exportación" },
+    { "en": "Copy code to clipboard", "fr": "Copier le code dans le presse-papier", "es": "Copiar código al portapapeles" },
+    { "en": "Exportation", "fr": "Exportation", "es": "Exportación" },
+    { "en": "Language", "fr": "Langue", "es": "Idioma" },
+    { "en": "Code", "fr": "Code", "es": "Código" },
+    { "en": "Click to view detailed information", "fr": "Cliquez pour voir les informations détaillées", "es": "Haga clic para ver información detallada" },
+
+
+    { "en": "Feature", "fr": "Entité", "es": "Entidad" },
+    { "en": "Features", "fr": "Entités", "es": "Entidades" },
+    { "en": "feature", "fr": "entité", "es": "entidad" },
+    { "en": "features", "fr": "entités", "es": "entidades" },
+    { "en": "Variable", "fr": "Variable", "es": "Variable" },
+    { "en": "Variables", "fr": "Variables", "es": "Variables" },
+    { "en": "variable", "fr": "variable", "es": "variable" },
+    { "en": "variables", "fr": "variables", "es": "variables" },
+
+
+    { "en": "Generated code", "fr": "Code généré", "es": "Código generado" },
+    { "en": "Copy", "fr": "Copier", "es": "Copiar" },
+
+
+    { "en": "Import data", "fr": "Importer des données", "es": "Importar datos" },
+    { "en": "My R environment", "fr": "Mon environnement R", "es": "Mi entorno R" },
+    { "en": "sf datasets available", "fr": "Jeux de données sf disponibles", "es": "Conjuntos de datos sf disponibles" },
+    { "en": "Select one or more datasets", "fr": "Sélectionnez un ou plusieurs jeux de données", "es": "Seleccione uno o más conjuntos de datos" },
+    { "en": "Import", "fr": "Importer", "es": "Importar" },
+    { "en": "Preview", "fr": "Aperçu", "es": "Vista previa" },
+    { "en": "Close preview", "fr": "Fermer l'aperçu", "es": "Cerrar vista previa" },
+    { "en": "Dataset", "fr": "Jeu de données", "es": "Conjunto de datos" },
+    { "en": "Datasets", "fr": "Jeux de données", "es": "Conjuntos de datos" },
+    { "en": "Reference CRS (from already imported data):", "fr": "SCR de référence (à partir des données déjà importées) :", "es": "SCR de referencia (de los datos ya importados):" },
+    { "en": "CRS conflict: selected datasets use different coordinate reference systems.", "fr": "Conflit de SCR : les jeux de données sélectionnés utilisent des systèmes de référence de coordonnées différents.", "es": "Conflicto de SCR: los conjuntos de datos seleccionados utilizan sistemas de referencia de coordenadas diferentes." },
+    { "en": "Consider reprojecting before use.", "fr": "Envisagez de reprojeter avant utilisation.", "es": "Considere reproyectar antes de usar." },
+    { "en": "No sf dataset found in the environment", "fr": "Aucun jeu de données sf trouvé dans l'environnement", "es": "No se encontró ningún conjunto de datos sf en el entorno" },
+    { "en": "Unsupported file format.", "fr": "Format de fichier non pris en charge.", "es": "Formato de archivo no compatible." },
+    { "en": "Could not read the file:", "fr": "Impossible de lire le fichier :", "es": "No se pudo leer el archivo:" },
+
+
+    { "en": "Available datasets", "fr": "Jeux de données disponibles", "es": "Conjuntos de datos disponibles" },
+    { "en": "No imported dataset.", "fr": "Aucun jeu de données importé.", "es": "No hay conjuntos de datos importados." },
+    { "en": "Create a layer with this dataset", "fr": "Créer une couche avec ce jeu de données", "es": "Crear una capa con este conjunto de datos" },
+    { "en": "Remove dataset", "fr": "Supprimer le jeu de données", "es": "Eliminar conjunto de datos" },
+    { "en": "Show attribute table", "fr": "Afficher la table attributaire", "es": "Mostrar tabla de atributos" },
+    { "en": "Attribute table", "fr": "Table attributaire", "es": "Tabla de atributos" },
+    { "en": "No attributes to display (the dataset only has geometry).", "fr": "Aucun attribut à afficher (le jeu de données ne contient que des géométries).", "es": "No hay atributos para mostrar (el conjunto de datos solo tiene geometría)." },
+
+
+    { "en": "Map layers", "fr": "Couches cartographiques", "es": "Capas del mapa" },
+    { "en": "Drag and drop to reorder.", "fr": "Glisser-déposer pour réordonner.", "es": "Arrastrar y soltar para reordenar." },
+    { "en": "No layers added yet.", "fr": "Aucune couche ajoutée pour le moment.", "es": "No se han añadido capas aún." },
+    { "en": "Set as main layer", "fr": "Définir comme couche principale", "es": "Definir como capa principal" },
+    { "en": "Current main layer", "fr": "Couche principale actuelle", "es": "Capa principal actual" },
+    { "en": "Layer parameters", "fr": "Paramètres de la couche", "es": "Parámetros de la capa" },
+    { "en": "Remove layer", "fr": "Supprimer la couche", "es": "Suprimir capa" },
+
+
+    { "en": "About", "fr": "À propos", "es": "Acerca de" },
+    { "en": "Application", "fr": "Application", "es": "Aplicación" },
+    { "en": "Main dependencies", "fr": "Dépendances principales", "es": "Dependencias principales" },
+    { "en": "Package", "fr": "Package", "es": "Paquete" },
+    { "en": "Version", "fr": "Version", "es": "Versión" },
+    { "en": "License", "fr": "Licence", "es": "Licencia" },
+    { "en": "Environment", "fr": "Environnement", "es": "Entorno" },
+    { "en": "Source", "fr": "Source", "es": "Fuente" },
+
+
+    { "en": "File", "fr": "Fichier", "es": "Archivo" },
+    { "en": "File format", "fr": "Format de fichier", "es": "Formato de archivo" },
+    { "en": "File name", "fr": "Nom du fichier", "es": "Nombre del archivo" },
+    { "en": "Export", "fr": "Exporter", "es": "Exportar" },
+    { "en": "Dimension mode", "fr": "Mode de dimensionnement", "es": "Modo de dimensionamiento" },
+    { "en": "Define width, obtain optimal height", "fr": "Définir la largeur, obtenir la hauteur optimale", "es": "Definir ancho, obtener altura óptima" },
+    { "en": "Define height, obtain optimal width", "fr": "Définir la hauteur, obtenir la largeur optimale", "es": "Definir altura, obtener ancho óptimo" },
+    { "en": "Define both width and height", "fr": "Définir à la fois la largeur et la hauteur", "es": "Definir tanto el ancho como el alto" },
+    { "en": "Expand bounding box", "fr": "Étendre la boîte englobante", "es": "Expandir la caja delimitadora" },
+    { "en": "Width (px)", "fr": "Largeur (px)", "es": "Ancho (px)" },
+    { "en": "Height (px)", "fr": "Hauteur (px)", "es": "Alto (px)" },
+    { "en": "Resolution", "fr": "Résolution", "es": "Resolución" },
+    { "en": "Resolution (ppi, pixels per inch)", "fr": "Résolution (ppp, pixels par pouce)", "es": "Resolución (ppp, píxeles por pulgada)" },
+    { "en": "Map extent", "fr": "Étendue de la carte", "es": "Extensión del mapa" },
+    { "en": "Expand the map extent (share of the current extent)", "fr": "Étendre l'étendue de la carte (en part de l'étendue actuelle)", "es": "Expandir la extensión del mapa (parte de la extensión actual)" },
+    { "en": "Use only the <b>width</b> argument on mf_png/mf_svg, <b>height</b> is computed to get an optimal map ratio", "fr": "Utiliser uniquement l'argument <b>width</b> sur mf_png/mf_svg, <b>height</b> est calculé pour obtenir un ratio de carte optimal", "es": "Usar solo el argumento <b>width</b> en mf_png/mf_svg, <b>height</b> se calcula para obtener una proporción de mapa óptima" },
+    { "en": "Use only the <b>height</b> argument on mf_png/mf_svg, <b>width</b> is computed to get an optimal map ratio", "fr": "Utiliser uniquement l'argument <b>height</b> sur mf_png/mf_svg, <b>width</b> est calculé pour obtenir un ratio de carte optimal", "es": "Usar solo el argumento <b>height</b> en mf_png/mf_svg, <b>width</b> se calcula para obtener una proporción de mapa óptima" },
+    { "en": "Use both <b>width</b> and <b>height</b> arguments on mf_png/mf_svg to get a custom map ratio", "fr": "Utiliser les arguments <b>width</b> et <b>height</b> sur mf_png/mf_svg pour obtenir un ratio personnalisé", "es": "Usar ambos argumentos <b>width</b> y <b>height</b> en mf_png/mf_svg para obtener una proporción de mapa personalizada" },
+
+    { "en": "Title", "fr": "Titre", "es": "Título" },
+    { "en": "Credits", "fr": "Crédits", "es": "Créditos" },
+    { "en": "Content", "fr": "Contenu", "es": "Contenido" },
+    { "en": "Default theme position", "fr": "Position par défaut du thème", "es": "Posición predeterminada del tema" },
+    { "en": "Choose a position", "fr": "Choisir une position", "es": "Elegir una posición" },
+    { "en": "Show title in tab", "fr": "Afficher le titre dans un onglet", "es": "Mostrar título en una pestaña" },
+    { "en": "Display title inside the plot area", "fr": "Afficher le titre à l'intérieur de la zone de tracé", "es": "Mostrar título dentro del área de trazado" },
+    { "en": "Display title as a banner", "fr": "Afficher le titre en tant que bannière", "es": "Mostrar título como banner" },
+
+    { "en": "Logo", "fr": "Logo", "es": "Logo" },
+    { "en": "Add logo", "fr": "Ajouter un logo", "es": "Agregar un logo" },
+    { "en": "Select an image file to use as a logo on the map.", "fr": "Sélectionnez un fichier image à utiliser comme logo sur la carte.", "es": "Seleccione un archivo de imagen para usar como logotipo en el mapa." },
+    { "en": "Please click on the map to set the position of the logo.", "fr": "Veuillez cliquer sur la carte pour définir la position du logo.", "es": "Haga clic en el mapa para definir la posición del logo." },
+    { "en": "Scaling factor", "fr": "Facteur d'échelle", "es": "Factor de escala" },
+    { "en": "Selected logo:", "fr": "Logo sélectionné :", "es": "Logo seleccionado:" },
+    { "en": "Use image initial size", "fr": "Utiliser la taille initiale de l'image", "es": "Usar el tamaño inicial de la imagen" },
+
+
+    { "en": "North arrow", "fr": "Flèche nord", "es": "Flecha norte" },
+    { "en": "Add north arrow", "fr": "Ajouter une flèche nord", "es": "Agregar una flecha norte" },
+    { "en": "Select position", "fr": "Sélectionner la position", "es": "Seleccionar posición" },
+    { "en": "Please click on the map to set the position of the north arrow.", "fr": "Veuillez cliquer sur la carte pour définir la position de la flèche nord.", "es": "Haga clic en el mapa para definir la posición de la flecha norte." },
+
+
+    { "en": "Scale bar", "fr": "Barre d'échèlle", "es": "Barra de escala" },
+    { "en": "Add scale bar", "fr": "Ajouter une barre d'échelle", "es": "Agregar una barra de escala" },
+    { "en": "Please click on the map to set the position of the scale bar.", "fr": "Veuillez cliquer sur la carte pour définir la position de la barre d'échelle.", "es": "Haga clic en el mapa para definir la posición de la barra de escala." },
+    { "en": "Text size", "fr": "Taille du texte", "es": "Tamaño del texto" },
+    { "en": "Size", "fr": "Taille", "es": "Tamaño" },
+    { "en": "Scale unit", "fr": "Unité de la barre d'échelle", "es": "Unidad de la barra de escala" },
+    { "en": "Scale bar is not available for geographic (lon/lat) CRS layers.", "fr": "La barre d'échelle n'est pas disponible pour les couches avec un SCR géographique (lon/lat).", "es": "La barra de escala no está disponible para capas con CRS geográfico (lon/lat)." },
+    { "en": "Note that scale bar is only available for non-geographic layers.", "fr": "Notez que la barre d'échelle n'est disponible que pour les couches non géographiques.", "es": "Tenga en cuenta que la barra de escala solo está disponible para capas no geográficas." },
+
+
+    { "en": "Text", "fr": "Texte", "es": "Texto" },
+    { "en": "Text element", "fr": "Élément textuel", "es": "Elemento de texto" },
+    { "en": "Text elements", "fr": "Éléments textuels", "es": "Elementos de texto" },
+    { "en": "Add a text element", "fr": "Ajouter un élément textuel", "es": "Agregar un elemento de texto" },
+    { "en": "No text element yet.", "fr": "Aucun élément textuel pour le moment.", "es": "No hay ningún elemento de texto aún." },
+    { "en": "(empty)", "fr": "(vide)", "es": "(vacío)" },
+    { "en": "Coordinates", "fr": "Coordonnées", "es": "Coordenadas" },
+    { "en": "Click on the locate button", "fr": "Cliquez sur le bouton de localisation", "es": "Haga clic en el botón de localización" },
+    { "en": "Click here, then on the map", "fr": "Cliquez ici, puis sur la carte", "es": "Haga clic aquí, luego en el mapa" },
+    { "en": "Position relative to coordinates", "fr": "Position relative aux coordonnées", "es": "Posición relativa a las coordenadas" },
+    { "en": "Please click on the map to set the position of the text element.", "fr": "Veuillez cliquer sur la carte pour définir la position de l'élément textuel.", "es": "Haga clic en el mapa para definir la posición del elemento de texto." },
+    { "en": "Alignment mode", "fr": "Mode d'alignement", "es": "Modo de alineación" },
+    { "en": "Offset", "fr": "Décalage", "es": "Desplazamiento" },
+    { "en": "No line (line = 0)", "fr": "Pas de ligne (ligne = 0)", "es": "Sin línea (línea = 0)" },
+    { "en": "Straight line (line = 1)", "fr": "Ligne droite (ligne = 1)", "es": "Línea recta (línea = 1)" },
+    { "en": "Line with an angle (line = 2)", "fr": "Ligne avec un angle (ligne = 2)", "es": "Línea con un ángulo (línea = 2)" },
+    { "en": "Curved line (line = 3)", "fr": "Ligne courbe (ligne = 3)", "es": "Línea curva (línea = 3)" },
+    { "en": "Enter your text here...", "fr": "Entrez votre texte ici...", "es": "Ingrese su texto aquí..." },
+
+
+    { "en": "Frame", "fr": "Cadre", "es": "Marco" },
+    { "en": "Add frame", "fr": "Ajouter un cadre", "es": "Agregar un marco" },
+    { "en": "Extent", "fr": "Étendue", "es": "Extensión" },
+    { "en": "Line type", "fr": "Type de ligne", "es": "Tipo de línea" },
+    { "en": "Solid (lty = 1)", "fr": "Plein (lty = 1)", "es": "Sólido (lty = 1)" },
+    { "en": "Dashed (lty = 2)", "fr": "Tirets (lty = 2)", "es": "Guiones (lty = 2)" },
+    { "en": "Dotted (lty = 3)", "fr": "Pointillés (lty = 3)", "es": "Punteado (lty = 3)" },
+    { "en": "Dotdash (lty = 4)", "fr": "Point-tiret (lty = 4)", "es": "Punto-guion (lty = 4)" },
+    { "en": "Longdash (lty = 5)", "fr": "Tiret long (lty = 5)", "es": "Guion largo (lty = 5)" },
+    { "en": "Twodash (lty = 6)", "fr": "Double tiret (lty = 6)", "es": "Dos guiones (lty = 6)" },
+
+
+    { "en": "Portrayal settings", "fr": "Paramètres de représentation", "es": "Configuración de la representación" },
+    { "en": "Portrayal", "fr": "Représentation", "es": "Representación" },
+    { "en": "Legend", "fr": "Légende", "es": "Leyenda" },
+    { "en": "Portrayal type", "fr": "Type de représentation", "es": "Tipo de representación" },
+    { "en": "Variable 1 (size)", "fr": "Variable 1 (taille)", "es": "Variable 1 (tamaño)" },
+    { "en": "Variable 2 (color)", "fr": "Variable 2 (couleur)", "es": "Variable 2 (color)" },
+    { "en": "Use theme default color", "fr": "Utiliser la couleur par défaut du thème", "es": "Usar el color predeterminado del tema" },
+    { "en": "Color", "fr": "Couleur", "es": "Color" },
+    { "en": "Custom color", "fr": "Couleur personnalisée", "es": "Color personalizado" },
+    { "en": "Opacity", "fr": "Opacité", "es": "Opacidad" },
+    { "en": "Fill color", "fr": "Couleur de remplissage", "es": "Color de relleno" },
+    { "en": "Custom border color", "fr": "Couleur de bordure personnalisée", "es": "Color de borde personalizado" },
+    { "en": "Custom fill color", "fr": "Couleur de remplissage personnalisée", "es": "Color de relleno personalizado" },
+    { "en": "Color for missing values", "fr": "Couleur pour les valeurs manquantes", "es": "Color para valores faltantes" },
+    { "en": "Label for missing values", "fr": "Libellé pour les valeurs manquantes", "es": "Etiqueta para valores faltantes" },
+    { "en": "Symbol type for missing values", "fr": "Type de symbole pour les valeurs manquantes", "es": "Tipo de símbolo para valores faltantes" },
+    { "en": "Symbol size for missing values", "fr": "Taille du symbole pour les valeurs manquantes", "es": "Tamaño del símbolo para valores faltantes" },
+    { "en": "Border color", "fr": "Couleur de bordure", "es": "Color del borde" },
+    { "en": "Border width", "fr": "Largeur de bordure", "es": "Ancho del borde" },
+    { "en": "Line width",  "fr": "Épaisseur des lignes", "es": "Ancho de las líneas" },
+    { "en": "Symbol type", "fr": "Type de symbole", "es": "Tipo de símbolo" },
+    { "en": "Circle (pch = 21)", "fr": "Cercle (pch = 21)", "es": "Círculo (pch = 21)" },
+    { "en": "Square (pch = 22)", "fr": "Carré (pch = 22)", "es": "Cuadrado (pch = 22)" },
+    { "en": "Diamond (pch = 23)", "fr": "Diamant (pch = 23)", "es": "Diamante (pch = 23)" },
+    { "en": "Triangle, upward-pointing (pch = 24)", "fr": "Triangle pointant vers le haut (pch = 24)", "es": "Triángulo apuntando hacia arriba (pch = 24)" },
+    { "en": "Triangle, downward-pointing (pch = 25)", "fr": "Triangle pointant vers le bas (pch = 25)", "es": "Triángulo apuntando hacia abajo (pch = 25)" },
+    { "en": "Symbol size", "fr": "Taille du symbole", "es": "Tamaño del símbolo" },
+    { "en": "Size of biggest symbol", "fr": "Taille du plus grand symbole", "es": "Tamaño del símbolo más grande" },
+    { "en": "Palette", "fr": "Palette", "es": "Paleta" },
+    { "en": "Number of classes", "fr": "Nombre de classes", "es": "Número de clases" },
+    { "en": "Classification", "fr": "Discrétisation", "es": "Clasificación" },
+    { "en": "Open classification panel", "fr": "Ouvrir la fenêtre de discrétisation", "es": "Abre el panel de clasificación" },
+    { "en": "Please click on the map to set the position of the legend.", "fr": "Veuillez cliquer sur la carte pour définir la position de la légende.", "es": "Haga clic en el mapa para definir la posición de la leyenda." },
+    { "en": "Leave empty for default title", "fr": "Laisser vide pour le titre par défaut", "es": "Dejar vacío para el título predeterminado" },
+    { "en": "Values rounding", "fr": "Arrondi des valeurs", "es": "Redondeo de los valores" },
+    { "en": "Reverse palette", "fr": "Inverser la palette", "es": "Invertir la paleta" },
+    { "en": "Fill opacity", "fr": "Opacité du remplissage", "es": "Opacidad del relleno" },
+    { "en": "Display a shadow", "fr": "Afficher une ombre", "es": "Mostrar una sombra" },
+    { "en": "Shadow extent", "fr": "Étendue de l'ombre", "es": "Extensión de la sombra" },
+    { "en": "Title variable 1 (size)", "fr": "Titre variable 1 (taille)", "es": "Título variable 1 (tamaño)" },
+    { "en": "Title variable 1 (symbol)", "fr": "Titre variable 1 (symbole)", "es": "Título variable 1 (símbolo)" },
+    { "en": "Title variable 2 (color)", "fr": "Titre variable 2 (couleur)", "es": "Título variable 2 (color)" },
+    { "en": "Thousands separator", "fr": "Séparateur de milliers", "es": "Separador de miles" },
+    { "en": "Decimal separator", "fr": "Séparateur décimal", "es": "Separador decimal" },
+    { "en": "Add a frame", "fr": "Ajouter un cadre", "es": "Agregar un marco" },
+    { "en": "No valid variables are available for this type of representation. Type reset to 'base'.", "fr": "Aucune variable valide disponible pour ce type de représentation. Type réinitialisé à 'base'.", "es": "No hay ninguna variable válida disponible para este tipo de representación. El tipo se ha restablecido a 'base'." },
+    { "en": "Allow labels to overlap", "fr": "Autoriser le chevauchement des étiquettes", "es": "Permitir que las etiquetas se superpongan" },
+    { "en": "Other options", "fr": "Autres options", "es": "Otras opciones" },
+    { "en": "Apply", "fr": "Appliquer", "es": "Aplicar" },
+
+
+    {
+      "en": "The scale bar can be added with **mf_scale()** and customized in its position (`pos` argument), color (`col` argument), text size (`cex` argument) and line width (`lwd` argument).\n\nOther options (not available in the GUI) are `adj` (to adjust the postion of the scale bar in x and y directions) and `x` (which accepts an object of class `crs`, `sf` or `sfc`; if set, the CRS of `x` will be used instead of `crs_units` to define CRS units.).\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_scale.html' target='_blank'>&#x2197; Reference documentation</a>",
+      "fr": "La barre d'échelle peut être ajoutée avec **mf_scale()** et personnalisée dans sa position (argument `pos`), couleur (argument `col`), taille du texte (argument `cex`) et largeur de ligne (argument `lwd`).\n\nAutres options (non disponibles dans l'interface graphique) sont `adj` (pour ajuster la position de la barre d'échelle dans les directions x et y) et `x` (qui accepte un objet de classe `crs`, `sf` ou `sfc`; si défini, le CRS de `x` sera utilisé à la place de `crs_units` pour définir les unités CRS.).\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_scale.html' target='_blank'>&#x2197; Documentation de référence</a>",
+      "es": "La barra de escala se puede agregar con **mf_scale()** y personalizar en su posición (`pos` como argumento), color (`col` como argumento), tamaño del texto (`cex` como argumento) y ancho de línea (`lwd` como argumento).\n\nOtras opciones (no disponibles en la interfaz gráfica) son `adj` (para ajustar la posición de la barra de escala en las direcciones x e y) y `x` (que acepta un objeto de clase `crs`, `sf` o `sfc`; si se establece, el CRS de `x` se usará en lugar de `crs_units` para definir las unidades CRS.).\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_scale.html' target='_blank'>&#x2197; Documentación de referencia</a>"
+    },
+    {
+      "en": "The north arrow can be added with **mf_arrow()** and customized in its position (`pos` argument), color (`col` argument) and size (`cex` argument).\n\nOther options (not available in the GUI) are `adj` (to adjust the postion of the north arrow in x and y directions) and `align` (which accepts an object of class `sf` or `sfc` to adjust the arrow to the real north).\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_arrow.html' target='_blank'>&#x2197; Reference documentation</a>",
+      "fr": "La flèche nord peut être ajoutée avec **mf_arrow()** et personnalisée dans sa position (argument `pos`), couleur (argument `col`) et taille (argument `cex`).\n\nAutres options (non disponibles dans l'interface graphique) sont `adj` (pour ajuster la position de la flèche nord dans les directions x et y) et `align` (qui accepte un objet de classe `sf` ou `sfc` pour ajuster la flèche au nord réel).\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_arrow.html' target='_blank'>&#x2197; Documentation de référence</a>",
+      "es": "La flecha norte se puede añadir con **mf_arrow()** y personalizar en cuanto a su posición (`pos` como argumento), color (`col` como argumento) y tamaño (`cex` como argumento).\n\nOtras opciones (no disponibles en la interfaz gráfica) son `adj` (para ajustar la posición de la flecha norte en las direcciones x e y) y `align` (que acepta un objeto de clase `sf` o `sfc` para ajustar la flecha al norte real).\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_arrow.html' target='_blank'>&#x2197; Documentación de referencia</a>"
+    },
+    {
+      "en": "The title is a text element that can be added to the map to provide a title or description with **mf_title()**.\n\nIt can be positioned in the default theme position or in three different locations: left, center or right.\n\nThe content of the title can include line breaks using `\\n` for better formatting.\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_title.html' target='_blank'>&#x2197; Reference documentation</a>",
+      "fr": "Le titre est un élément textuel qui peut être ajouté à la carte pour fournir un titre ou une description avec **mf_title()**.\n\nIl peut être positionné dans la position par défaut du thème ou dans trois emplacements différents : gauche, centre ou droite.\n\nLe contenu du titre peut inclure des sauts de ligne en utilisant `\\n` pour une meilleure mise en forme.\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_title.html' target='_blank'>&#x2197; Documentation de référence</a>",
+      "es": "El título es un elemento de texto que se puede agregar al mapa para proporcionar un título o descripción con **mf_title()**.\n\nSe puede posicionar en la posición predeterminada del tema o en tres ubicaciones diferentes: izquierda, centro o derecha.\n\nEl contenido del título puede incluir saltos de línea usando `\\n` para un mejor formato.\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_title.html' target='_blank'>&#x2197; Documentación de referencia</a>"
+    },
+    {
+      "en": "Credits are text elements that can be added to the map to provide information about the data sources, authorship, or any other relevant information with **mf_credits()**.\n\nThey can be positioned in the default theme position or in three different locations: bottom left, bottom right or right bottom (in which the text is rotated vertically).\n\nThe content of the credits can include line breaks using `\\n` for better formatting.\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_credits.html' target='_blank'>&#x2197; Reference documentation</a>",
+      "fr": "Les crédits sont des éléments textuels qui peuvent être ajoutés à la carte pour fournir des informations sur les sources de données, l'auteur ou toute autre information pertinente avec **mf_credits()**.\n\nIls peuvent être positionnés dans la position par défaut du thème ou dans trois emplacements différents : en bas à gauche, en bas à droite ou en bas à droite (dans lequel le texte est tourné verticalement).\n\nLe contenu des crédits peut inclure des sauts de ligne en utilisant `\\n` pour une meilleure mise en forme.\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_credits.html' target='_blank'>&#x2197; Documentation de référence</a>",
+      "es": "Los créditos son elementos de texto que se pueden añadir al mapa para proporcionar información sobre las fuentes de datos, autoría o cualquier otra información relevante con **mf_credits()**.\n\nSe pueden posicionar en la posición predeterminada del tema o en tres ubicaciones diferentes: abajo a la izquierda, abajo a la derecha o abajo a la derecha (en el que el texto se gira verticalmente).\n\nEl contenido de los créditos puede incluir saltos de línea usando `\\n` para un mejor formato.\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_credits.html' target='_blank'>&#x2197; Documentación de referencia</a>"
+    },
+    {
+      "en": "Logos/images can be added with **mf_logo()** and customized in their position (`pos` argument) and size (`cex` argument).\n\nThe other options (not available in the GUI) is `adj` (to adjust the postion of the logo in x and y directions).\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_logo.html' target='_blank'>&#x2197; Reference documentation</a>",
+      "fr": "Des logos/images peuvent être ajoutés avec **mf_logo()** et personnalisés dans leur position (argument `pos`) et taille (argument `cex`).\n\nL'autre option (non disponible dans l'interface graphique) est `adj` (pour ajuster la position du logo dans les directions x et y).\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_logo.html' target='_blank'>&#x2197; Documentation de référence</a>",
+      "es": "Los logotipos e imágenes se pueden añadir con **mf_logo()** y personalizar en cuanto a su posición (`pos` como argumento) y tamaño (`cex` como argumento).\n\nLa otra opción (no disponible en la interfaz gráfica) es `adj` (para ajustar la posición del logo en las direcciones x e y).\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_logo.html' target='_blank'>&#x2197; Documentación de referencia</a>"
+    },
+    {
+      "en": "Text elements can be added to the map using **mf_text()**.\n\nThe content of the text can include line breaks using `\\n` for better formatting.\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_text.html' target='_blank'>&#x2197; Reference documentation</a>",
+      "fr": "Des éléments textuels peuvent être ajoutés à la carte en utilisant **mf_text()**.\n\nLe contenu du texte peut inclure des sauts de ligne en utilisant `\\n` pour une meilleure mise en forme.\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_text.html' target='_blank'>&#x2197; Documentation de référence</a>",
+      "es": "Los elementos de texto se pueden agregar al mapa usando **mf_text()**.\n\nEl contenido del texto puede incluir saltos de línea usando `\\n` para un mejor formato.\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_text.html' target='_blank'>&#x2197; Documentación de referencia</a>"
+    },
+    {
+      "en": "A frame can be added with **mf_frame()** and customized in its extent (`extent` argument, which accepts either `map` or `figure`), color (`col` argument), line width (`lwd` argument) and line type (`lty` argument).\n\nNote that some themes already declare a frame (this is the case, for example, with the `rzine` theme). In this case, using **mf_frame()** will override the default theme frame with the specified options.\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_frame.html' target='_blank'>&#x2197; Reference documentation</a>",
+      "fr": "Un cadre peut être ajouté avec **mf_frame()** et personnalisé dans son étendue (argument `extent`, qui accepte soit `map` ou `figure`), couleur (argument `col`), largeur de ligne (argument `lwd`) et type de ligne (argument `lty`).\n\nNotez que certains thèmes déclarent déjà un cadre (c'est le cas, par exemple, avec le thème `rzine`). Dans ce cas, l'utilisation de **mf_frame()** remplacera le cadre par défaut du thème avec les options spécifiées.\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_frame.html' target='_blank'>&#x2197; Documentation de référence</a>",
+      "es": "Un marco se puede añadir con **mf_frame()** y personalizar en cuanto a su extensión (`extent` como argumento, que acepta `map` o `figure`), color (`col` como argumento), ancho de línea (`lwd` como argumento) y tipo de línea (`lty` como argumento).\n\nTenga en cuenta que algunos temas ya declaran un marco (este es el caso, por ejemplo, con el tema `rzine`). En este caso, usar **mf_frame()** anulará el marco de tema predeterminado con las opciones especificadas.\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_frame.html' target='_blank'>&#x2197; Documentación de referencia</a>"
+    },
+    {
+      "en": "**mf_theme()** sets a map theme. A theme is a set of graphical parameters that are applied to maps created with mapsf.\nThese parameters are:\n\n- figure margins and frames,\n- background, foreground and highlight colors,\n- default sequential and qualitative palettes,\n- title options (position, size, banner...).\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_theme.html' target='_blank'>&#x2197; Reference documentation</a>",
+      "fr": "**mf_theme()** définit un thème de carte. Un thème est un ensemble de paramètres graphiques qui sont appliqués aux cartes créées avec mapsf.\nCes paramètres sont :\n\n- les marges et cadres de la figure,\n- les couleurs de fond, de premier plan et de surlignage,\n- les palettes séquentielles et qualitatives par défaut,\n- les options de titre (position, taille, bannière...).\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_theme.html' target='_blank'>&#x2197; Documentation de référence</a>",
+      "es": "**mf_theme()** establece un tema de mapa. Un tema es un conjunto de parámetros gráficos que se aplican a los mapas creados con mapsf.\nEstos parámetros son:\n\n- márgenes y marcos de la figura,\n- colores de fondo, de primer plano y de resaltado,\n- paletas secuenciales y cualitativas predeterminadas,\n- opciones de título (posición, tamaño, banner...).\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_theme.html' target='_blank'>&#x2197; Documentación de referencia</a>"
+    },
+    {
+      "en": "Dimensions and resolution are crucial parameters for map export, as they directly impact the quality of the exported map and the height/width ratio of the resulting image. Those values are used by both **mf_svg()** and **mf_png()** functions for export.\n\n<a href='https://riatelab.github.io/mapsf/articles/how_to_export_maps.html' target='_blank'>&#x2197; Vignette about exporting maps</a>",
+      "fr": "Les dimensions et la résolution sont des paramètres cruciaux pour l'exportation de la carte, car ils impactent directement la qualité de la carte exportée et le rapport hauteur/largeur de l'image résultante. Ces valeurs sont utilisées à la fois par les fonctions **mf_svg()** et **mf_png()** pour l'exportation.\n\n<a href='https://riatelab.github.io/mapsf/articles/how_to_export_maps.html' target='_blank'>&#x2197; Vignette sur l'exportation des cartes</a>",
+      "es": "Las dimensiones y la resolución son parámetros cruciales para la exportación del mapa, ya que impactan directamente en la calidad del mapa exportado y la relación altura/anchura de la imagen resultante. Estos valores son utilizados tanto por las funciones **mf_svg()** como por **mf_png()** para la exportación.\n\n<a href='https://riatelab.github.io/mapsf/articles/how_to_export_maps.html' target='_blank'>&#x2197; Viñeta sobre la exportación de mapas</a>"
+    },
+    {
+      "en": "**mf_map()** is the central function of mapsf. It allows you to implement the different types of supported maps. Its three main arguments are `x` (an object of class `sf`), `var` (the name of the variable(s) to represent), and `type` (the type of representation). The other arguments are parameters for customizing the map and the legend, which vary depending on the chosen type of representation.\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_map.html' target='_blank'>&#x2197; Reference documentation</a>",
+      "fr": "**mf_map()** est la fonction centrale de mapsf. Elle permet de mettre en oeuvre les différents type de carte supportés. Ses trois principaux arguments sont `x` (un objet de classe `sf`), `var` (le nom de la ou des variables à représenter) et `type` (le type de représentation). Les autres arguments sont des paramètres de personnalisation de la carte et de la légende, qui varient en fonction du type de représentation choisi.\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_map.html' target='_blank'>&#x2197; Documentation de référence</a>",
+      "es": "**mf_map()** es la función central de mapsf. Permite implementar los diferentes tipos de mapas soportados. Sus tres argumentos principales son `x` (un objeto de clase `sf`), `var` (el nombre de la o las variables a representar) y `type` (el tipo de representación). Los otros argumentos son parámetros para personalizar el mapa y la leyenda, que varían según el tipo de representación elegido.\n\n<a href='https://riatelab.github.io/mapsf/reference/mf_map.html' target='_blank'>&#x2197; Documentación de referencia</a>"
+    },
+    {
+      "en": "Two file formats are available for exporting maps: PNG and SVG.\n\nSVG export is the perfect solution for editing maps with desktop vector graphics software, such as Inkscape. SVG is a vector graphics file format.\n\nPNG export should be used for maps that do not require further modification. PNG is a raster graphics file format.\n\n**mf_png()** is the function used for PNG export, while **mf_svg()** is used for SVG export.\n\nBoth functions accept the same parameters for dimensions and resolution, which are crucial for ensuring the quality of the exported map.\n\n<a href='https://riatelab.github.io/mapsf/articles/how_to_export_maps.html' target='_blank'>&#x2197; Vignette about exporting maps</a>",
+      "fr": "Deux formats de fichier sont disponibles pour l'exportation des cartes : PNG et SVG.\n\nL'exportation SVG est la solution parfaite pour éditer les cartes avec un logiciel de graphisme vectoriel de bureau, tel qu'Inkscape. SVG est un format de fichier de graphisme vectoriel.\n\nL'exportation PNG doit être utilisée pour les cartes qui ne nécessitent pas de modification ultérieure. PNG est un format de fichier de graphisme raster.\n\n**mf_png()** est la fonction utilisée pour l'exportation PNG, tandis que **mf_svg()** est utilisée pour l'exportation SVG.\n\nLes deux fonctions acceptent les mêmes paramètres pour les dimensions et la résolution, qui sont cruciaux pour assurer la qualité de la carte exportée.\n\n<a href='https://riatelab.github.io/mapsf/articles/how_to_export_maps.html' target='_blank'>&#x2197; Vignette sur l'exportation des cartes</a>",
+      "es": "Dos formatos de archivo están disponibles para exportar mapas: PNG y SVG.\n\nLa exportación SVG es la solución perfecta para editar mapas con software de gráficos vectoriales de escritorio, como Inkscape. SVG es un formato de archivo de gráficos vectoriales.\n\nLa exportación PNG debe usarse para mapas que no requieren modificaciones adicionales. PNG es un formato de archivo de gráficos rasterizados.\n\n**mf_png()** es la función utilizada para la exportación PNG, mientras que **mf_svg()** se utiliza para la exportación SVG.\n\nAmbas funciones aceptan los mismos parámetros para dimensiones y resolución, que son cruciales para garantizar la calidad del mapa exportado.\n\n<a href='https://riatelab.github.io/mapsf/articles/how_to_export_maps.html' target='_blank'>&#x2197; Viñeta sobre la exportación de mapas</a>"
+    },
+
+
+    { "en": "Position", "fr": "Position", "es": "Posición" },
+    { "en": "Cancel", "fr": "Annuler", "es": "Cancelar" },
+    { "en": "Close", "fr": "Fermer", "es": "Cerrar" }
+  ]
+}
